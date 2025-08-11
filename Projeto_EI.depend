@@ -1,0 +1,81 @@
+# depslib dependency file v1.0
+1642621654 source:d:\programas\codeblocks projects\projeto_ei\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<locale.h>
+	<string.h>
+	<malloc.h>
+	"funcoes_auxiliares.h"
+	"funcoes_membros.h"
+	"funcoes_testes.h"
+
+1642623572 source:d:\engenharia informática\primeiro ano\programação 1\projeto_ei\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<locale.h>
+	<string.h>
+	<malloc.h>
+	"funcoes_auxiliares.h"
+	"funcoes_membros.h"
+	"funcoes_testes.h"
+
+1642628013 source:d:\programas\codeblocks projects\projeto_ei\funcoes_auxiliares.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<malloc.h>
+	"funcoes_auxiliares.h"
+
+1642364825 d:\programas\codeblocks projects\projeto_ei\funcoes_auxiliares.h
+
+1642621654 d:\programas\codeblocks projects\projeto_ei\funcoes_membros.h
+	"funcoes_auxiliares.h"
+
+1642628013 source:d:\programas\codeblocks projects\projeto_ei\funcoes_membros.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"funcoes_membros.h"
+
+1642628013 source:d:\programas\codeblocks projects\projeto_ei\funcoes_testes.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"funcoes_testes.h"
+
+1642615462 d:\programas\codeblocks projects\projeto_ei\funcoes_testes.h
+	"funcoes_membros.h"
+
+1642623621 source:d:\engenharia informática\primeiro ano\programação 1\projeto_ei\funcoes_auxiliares.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<malloc.h>
+	"funcoes_auxiliares.h"
+
+1642606956 d:\engenharia informática\primeiro ano\programação 1\projeto_ei\funcoes_auxiliares.h
+
+1642625789 source:d:\engenharia informática\primeiro ano\programação 1\projeto_ei\funcoes_membros.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"funcoes_membros.h"
+
+1642623572 d:\engenharia informática\primeiro ano\programação 1\projeto_ei\funcoes_membros.h
+	"funcoes_auxiliares.h"
+
+1642625836 source:d:\engenharia informática\primeiro ano\programação 1\projeto_ei\funcoes_testes.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"funcoes_testes.h"
+
+1642623572 d:\engenharia informática\primeiro ano\programação 1\projeto_ei\funcoes_testes.h
+	"funcoes_membros.h"
+
